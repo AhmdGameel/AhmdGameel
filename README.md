@@ -1,34 +1,39 @@
-# Ahmed Gameel
-
-**Data Engineer** | Cairo, Egypt
-
-Building real-time streaming pipelines, lakehouse architectures, and analytical data warehouses with Python, SQL, Kafka, Flink, Spark, Iceberg, Airflow, and dbt.
-
-[LinkedIn](https://www.linkedin.com/in/AhmdGameel) | [Email](mailto:ahmmed.gammel@gmail.com) | [X](https://x.com/AhmdGameel) | [YouTube](https://www.youtube.com/@AhmdGameel)
+<h1 align="center">Ahmed Gameel</h1>
+<h3 align="center">Data Engineer | Cairo, Egypt</h3>
 
 ---
 
-## Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[tower-health-stream](https://github.com/AhmdGameel/tower-health-stream)** | Real-time telecom network intelligence and lakehouse pipeline monitoring 10,192 Egyptian cell towers, with event-time windowed outage detection, cached weather enrichment, partitioned Iceberg storage, dbt + DuckDB analytics (18 data tests), and an auto-provisioned Grafana NOC dashboard. | Kafka (KRaft), PyFlink, Iceberg, DuckDB, dbt, PostgreSQL, Grafana, Docker |
-| **[airflow-pyspark-etl-pipeline](https://github.com/AhmdGameel/airflow-pyspark-etl-pipeline)** | Fully Dockerized batch ETL pipeline processing 10M+ web server logs with automated data quality checks, enrichment, and analytical aggregations. | Apache Airflow, PySpark, Python, Docker |
-| **[unified-sales-warehouse](https://github.com/AhmdGameel/unified-sales-warehouse)** | Unified analytical data warehouse integrating CRM and ERP sales sources using Medallion Architecture (Bronze, Silver, Gold) and Star Schema dimensional modeling. | SQL Server, T-SQL, Data Modeling, ETL |
-| **[RealEstate-ETL-Pipeline](https://github.com/AhmdGameel/RealEstate-ETL-Pipeline)** | Automated end-to-end ETL pipeline for real estate sales data built on a containerized Hadoop ecosystem. | Apache Airflow, Hadoop HDFS, Apache Hive, Docker |
+<h2 align="center">About Me</h2>
+<p align="center">
+Data Engineer focused on designing and building scalable streaming pipelines, lakehouse architectures, and analytical data warehouses. I work across real-time event processing, batch orchestration, and dimensional modeling to turn raw data into reliable analytics systems.
+</p>
 
 ---
 
-## Technical Stack
-
-- **Languages:** Python, SQL (PostgreSQL, T-SQL), Bash
-- **Streaming & Distributed Processing:** Apache Kafka (KRaft), Apache Flink (PyFlink), Apache Spark (PySpark)
-- **Orchestration & Transformation:** Apache Airflow, dbt, DuckDB
-- **Storage & Warehousing:** Apache Iceberg, PostgreSQL, SQL Server, Hadoop HDFS, Apache Hive, Dimensional Modeling, Medallion Architecture
-- **Cloud, BI & Infrastructure:** Microsoft Azure, Microsoft Fabric, Docker, Grafana, Power BI, Linux, Git
+<h2 align="center">Connect with Me</h2>
+<p align="center">
+  <a href="mailto:ahmmed.gammel@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/AhmdGameel"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/AhmdGameel"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://x.com/AhmdGameel"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.youtube.com/@AhmdGameel"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
 
 ---
 
-## Community
+<h2 align="center">Technical Skills</h2>
 
-- Former Senior Student Ambassador at Microsoft (Microsoft Learn Student Ambassadors)
+<p align="center">
+  <strong>Languages:</strong> Python, SQL (PostgreSQL, T-SQL), Bash<br/>
+  <strong>Streaming & Processing:</strong> Apache Kafka (KRaft), Apache Flink (PyFlink), Apache Spark (PySpark)<br/>
+  <strong>Orchestration & Analytics:</strong> Apache Airflow, dbt, DuckDB<br/>
+  <strong>Storage & Warehousing:</strong> Apache Iceberg, PostgreSQL, SQL Server, Hadoop HDFS, Apache Hive, Medallion Architecture, Star Schema<br/>
+  <strong>Cloud, BI & Infrastructure:</strong> Microsoft Azure, Microsoft Fabric, Docker, Grafana, Power BI, Linux, Git
+</p>
+
+---
+
+<h2 align="center">Community</h2>
+<p align="center">
+  Former Senior Student Ambassador @Microsoft | Former President @MCC-KFS
+</p>
